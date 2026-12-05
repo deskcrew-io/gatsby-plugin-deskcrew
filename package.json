@@ -20,14 +20,14 @@
     "deskcrew"
   ],
   "license": "MIT",
-  "homepage": "https://deskcrew.io",
+  "homepage": "https://deskcrew.io/integrations/gatsby",
   "author": {
     "name": "DeskCrew",
     "url": "https://deskcrew.io"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/webmilmind1/gatsby-plugin-deskcrew.git"
+    "url": "git+https://github.com/deskcrew-io/gatsby-plugin-deskcrew.git"
   },
   "main": "index.js",
   "files": [
